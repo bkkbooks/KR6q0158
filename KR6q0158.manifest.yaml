@@ -1,0 +1,73 @@
+canonical_identifier: bkk:krp/KR6q0158/v1
+canonical_location: https://kanripo.org/bkk/KR6q0158/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 叢林公論
+  identifiers:
+    alt_id:
+    - X64n1268
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X64/X64n1268.xml
+    old_id: X64n1268
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0158_000.yaml, hash: 'sha256:6b429966954fc8ff64bbcf08bd689bbffec9591008ac423a643595cac5c60f3e'}
+  - {seq: 1, filename: KR6q0158_001.yaml, hash: 'sha256:a937a42d2dca17296168051f503bd676f86cda5aeb0e1bb75bbfe038c91772d1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0158_000.markers.yaml, hash: 'sha256:2013172150a4edf94d11bec5a9d84515894601e7afd41b54ed93bc81c6b2b5be'}
+  - {seq: 1, role: markers, filename: assets/KR6q0158_001.markers.yaml, hash: 'sha256:b202a9ec0d39de50e65569f465876a11bf4e0f7c9d7453e007d21f0336e0ca40'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0158_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1268-A 叢林公論敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0158_X_000-mulu-2
+    span:
+    - front
+    - 288
+    - 288
+  label: 叢林公論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0158_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 11160
+  label: 叢林公論
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0158_X_001-mulu-1
+    span:
+    - body
+    - 10997
+    - 10997
+  label: No. 1268-B 䟦
+  type: mulu
+  level: 1
+hash: sha256:b089081345b48cb1a08deef48d8ed944cbd060c56cf06d3a8d3a3954e6ea9da7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
