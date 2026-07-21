@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0158_000.yaml, hash: 'sha256:216d3b6eeb62fb2c9ac6a5a275f135431b38f75a109daaad3e23ec421efe8a95'}
+  - {seq: 0, filename: KR6q0158_000.yaml, hash: 'sha256:06246eedbbde1ba06779e5530cbfa634bcb7c3f76df2f2098c1fcddf4672d309'}
   - {seq: 1, filename: KR6q0158_001.yaml, hash: 'sha256:d3662608e86c475577039f2f845ce030958e0425caedb8d8e3e6c33573ddc5ce'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0158_000.markers.yaml, hash: 'sha256:fc23680b9e6fb9e2e9b7c05c774678e7bbc45f68c73f87382d74508a13d6ce9f'}
+  - {seq: 0, role: markers, filename: assets/KR6q0158_000.markers.yaml, hash: 'sha256:2fb24e8ececc99e20cfdcc723cbc1c915529e75437bce9892fcb81e9802f1a5c'}
   - {seq: 1, role: markers, filename: assets/KR6q0158_001.markers.yaml, hash: 'sha256:9f9a71a490249f5fa04ae0b2e8f7ff4442352cf386c312ffb1404a29278e24fa'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0158_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1268-A 叢林公論敘
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0158_X_000-mulu-2
     span:
-    - front
+    - body
     - 288
     - 288
   label: 叢林公論
@@ -67,7 +67,7 @@ table_of_contents:
   label: No. 1268-B 䟦
   type: mulu
   level: 1
-hash: sha256:84a585e0ce961b867d9386ea7bf416573c3b9621233807e92fcf23e128808247
+hash: sha256:e9139064275b857c42b7f4cfc7d62d6baf97c544a7787982fdc873f70f6d1fda
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

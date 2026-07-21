@@ -1,14 +1,11 @@
 canonical_identifier: bkk:krp/KR6q0158/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 叢林公論敘鐘鼓非樂之本而器不可去論議非道之本而言不可亡苟存器而忘本樂之所以遁也立言而忘本道之所以喪也然而去器無以聞九韶之樂亡言無以顯一貫之道唯調器以中和樂之成也話言以大公道之明矣南蕩者菴老人豫之端友也拜教聲前踰越二紀迹其為人厚性體仁寬中育物平居間淡恂恂然似不能言者逮説法則詆訶佛祖談論則刻轢古今公論一萬餘言槩其緒餘非特起而作之也豫酌其理詣騫闕一無抑又所以究其黜訐蕩滅是非區區核其橾槮金根之謬深虞後學沿惑其説誕妄相紏舍正路而不由及推其至公至當優入聖域明與日月俱大與天地並深與江海埒峻與山嶽侔宏曠穹崇有本者如是於戲和氣薰郁惠風捭鬯未有不坼之枝學者毋以自枵淳熙己酉季春芋魁巖主宗惠敘
   hash: sha256:f12e0f1adf5fea3bb31ea608464e2f7a71a056cd1fa2c4d793359b8730025dc2
   markers:
   - {type: 序, offset: 0, content: No. 1268-A 叢林公論敘, id: KR6q0158_X_000-mulu-1, level: '1'}
   - {type: 其他, offset: 288, content: 叢林公論, id: KR6q0158_X_000-mulu-2, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 叢林公論
   edition:
@@ -17,4 +14,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X64/X64n1268.xml
     old_id: X64n1268
-hash: sha256:216d3b6eeb62fb2c9ac6a5a275f135431b38f75a109daaad3e23ec421efe8a95
+hash: sha256:06246eedbbde1ba06779e5530cbfa634bcb7c3f76df2f2098c1fcddf4672d309
